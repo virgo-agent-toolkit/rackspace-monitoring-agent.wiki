@@ -3,8 +3,26 @@ https://github.com/racker/virgo/tree/master/check
 # Documented
 http://docs.rackspace.com/cm/api/v1.0/cm-devguide/content/appendix-check-types.html
 
-# To-be Documented
-* agent.apache
+# To-be Formally Documented
+## agent.apache
+Agent basic application check
+
+Attributes:
+* url (optional): URL (defaults to http://127.0.0.1/server-status)
+* timeout (optional): Plugin execution timeout in milliseconds
+
+Metrics
+* total_access - gauge - accesses
+* total_kbytes - kilobytes - uint64
+* uptime - milliseconds - uint64
+* bytes_per_second - bytes - uint64
+* bytes_per_request - bytes - uint64
+* busy_workers - workers - uint64
+* idle_workers - workers - uint64
+* cpu_load - percent - double
+* requests - requests - double
+
+# To-be Tested
 * agent.mysql
 * agent.redis
 * agent.mssql_version
