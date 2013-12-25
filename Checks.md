@@ -15,12 +15,24 @@ Metrics
 * busy_workers - workers - uint64
 * bytes_per_request - bytes - uint64
 * bytes_per_second - bytes - uint64
+* closing
 * cpu_load - percent - double
+* dns
+* gracefully_finishing
+* idle
 * idle_workers - workers - uint64
-* requests - requests - double
+* keep_alive
+* logging
+* open
+* reading
+* requests_per_second 
+* sending
+* starting
+* (not found in metrics) requests - requests - double
 * total_access - gauge - accesses
 * total_kbytes - kilobytes - uint64
 * uptime - milliseconds - uint64
+* waiting
 
 # To-be Tested
 * agent.mysql
