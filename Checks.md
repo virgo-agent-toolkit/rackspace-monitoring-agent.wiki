@@ -12,15 +12,15 @@ Attributes:
 * timeout (optional): Plugin execution timeout in milliseconds
 
 Metrics
+* busy_workers - workers - uint64
+* bytes_per_request - bytes - uint64
+* bytes_per_second - bytes - uint64
+* cpu_load - percent - double
+* idle_workers - workers - uint64
+* requests - requests - double
 * total_access - gauge - accesses
 * total_kbytes - kilobytes - uint64
 * uptime - milliseconds - uint64
-* bytes_per_second - bytes - uint64
-* bytes_per_request - bytes - uint64
-* busy_workers - workers - uint64
-* idle_workers - workers - uint64
-* cpu_load - percent - double
-* requests - requests - double
 
 # To-be Tested
 * agent.mysql
