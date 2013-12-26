@@ -5,10 +5,12 @@ http://docs.rackspace.com/cm/api/v1.0/cm-devguide/content/appendix-check-types.h
 
 # To-be Formally Documented
 ## agent.apache
-Agent basic application check
+Agent basic application check that parses /server-status?auto to see how well the server is doing
+
+http://httpd.apache.org/docs/current/mod/mod_status.html
 
 Attributes:
-* url (optional): URL (defaults to http://127.0.0.1/server-status)
+* url (optional): URL (defaults to http://127.0.0.1/server-status?auto)
 * timeout (optional): Plugin execution timeout in milliseconds
 
 Metrics
