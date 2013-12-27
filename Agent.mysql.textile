@@ -20,18 +20,17 @@ Metrics
 |_.Metric|_.Description|_.Type|
 |core.aborted_clients|The number of connections that were aborted because the client died without closing the connection properly. See "MySQL Aborted_clients":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Aborted_clients|Int64|
 |innodb.buffer_pool_pages_dirty|The number of pages currently dirty. See "MySQL Innodb_buffer_pool_pages_dirty":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_dirty|Int64|
+|innodb.buffer_pool_pages_free|The number of free pages. See "Innodb_buffer_pool_pages_free":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_free|Int64|
+|innodb.buffer_pool_pages_flushed|The number of buffer pool page-flush requests. See "Innodb_buffer_pool_pages_flushed":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_flushed|Int64|
+|innodb.buffer_pool_pages_total|The total size of the buffer pool, in pages. See "Innodb_buffer_pool_pages_total":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_total|Int64|
+|innodb.row_lock_time|The total time spent in acquiring row locks, in milliseconds. See "Innodb_row_lock_time":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_row_lock_time|Int64|
+|innodb.row_lock_time_avg|The average time to acquire a row lock, in milliseconds. See "Innodb_row_lock_time_avg":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_row_lock_time_avg|Int64|
+|innodb.row_lock_time_max|The maximum time to acquire a row lock, in milliseconds. See "Innodb_row_lock_time_max":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_row_lock_time_max|Int64|
+|innodb.rows_deleted|The number of rows deleted from InnoDB tables. See "Innodb_rows_deleted":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_deleted|Int64|
+|innodb.rows_inserted|The number of rows inserted into InnoDB tables. See "Innodb_rows_inserted":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_inserted|Int64|
+|innodb.rows_read|The number of rows read from InnoDB tables. See "Innodb_rows_read":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_read|Int64|
+|innodb.rows_updated|The number of rows updated in InnoDB tables. See "Innodb_rows_updated":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_updated|Int64|
 
-
-  Innodb_buffer_pool_pages_free = { type = 'uint64', alias = 'innodb.buffer_pool_pages_free', unit = 'pages'},
-  Innodb_buffer_pool_pages_flushed = { type = 'uint64', alias = 'innodb.buffer_pool_pages_flushed', unit = 'pages'},
-  Innodb_buffer_pool_pages_total = { type = 'uint64', alias = 'innodb.buffer_pool_pages_total', unit = 'pages'},
-  Innodb_row_lock_time = { type = 'uint64', alias = 'innodb.row_lock_time', unit = 'milliseconds'},
-  Innodb_row_lock_time_avg = { type = 'uint64', alias = 'innodb.row_lock_time_avg', unit = 'milliseconds'},
-  Innodb_row_lock_time_max = { type = 'uint64', alias = 'innodb.row_lock_time_max', unit = 'milliseconds'},
-  Innodb_rows_deleted = { type = 'gauge', alias = 'innodb.rows_deleted', unit = 'rows'},
-  Innodb_rows_inserted = { type = 'gauge', alias = 'innodb.rows_inserted', unit = 'rows'},
-  Innodb_rows_read = { type = 'gauge', alias = 'innodb.rows_read', unit = 'rows'},
-  Innodb_rows_updated = { type = 'gauge', alias = 'innodb.rows_updated', unit = 'rows'},
 
   Queries = { type = 'gauge', alias = 'core.queries', unit = 'queries'},
 
