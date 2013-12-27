@@ -15,23 +15,23 @@ Averages giving the number of requests per second, the number of bytes served pe
 |busy_workers |The number of workers serving requests| Int64 |
 | bytes_per_request | Averages giving the number of request per second, the number of bytes served second | Int64 |
 |bytes_per_second|Averages giving the numeber of requests per second, the number of bytes per request|Int64|
-|closing| The number of workers in the status of "closing"|Int64|
+|closing| The number of workers closing connection|Int64|
 |cpu_load|Total percentage of CPU used by workers|Double|
-|dns| ? |Int64|
-|gracefully_finishing| The number of workers in the status of "gracefully finishing" | Int64|
-|idle| The number of workers in the status of "idle" |Int64|
+|dns| The number of workers performing DNS lookup |Int64|
+|gracefully_finishing| The number of workers gracefully finishing | Int64|
+|idle| The number of idle cleanup of workers |Int64|
 |idle_workers| The number of idle worker |Int64|
-|keep_alive| The number of workers in the status of "keep_alive" | Int64|
-|logging| The number of workers in the status of "logging" | Int64|
-|open| The number of workers in the status of "open" |Int64|
-|reading| The number of workers in the status of "reading" |Int64|
+|keep_alive| The number of workers kept alive (reading) | Int64|
+|logging| The number of workers logging | Int64|
+|open| The number of workers with no current process |Int64|
+|reading| The number of workers reading request |Int64|
 |requests_per_second|Number of requests per second|Int64|
-|sending| The number of workers in the status of "sending" | Int64|
-|starting| The number of workers in the status of "starting" | Int64|
+|sending| The number of workers sending reply | Int64|
+|starting| The number of workers starting up | Int64|
 |total_access| Total number of accesses served| Int64|
 |total_kbytes| Total kilobytes served|Int64|
 |uptime|Time since the last start/restart in milliseconds|Int64|
-|waiting| The number of workers in the status of "waiting" | Int64|
+|waiting| The number of workers waiting for connection | Int64|
 
 Todo
 * Any detailed description on the status?
