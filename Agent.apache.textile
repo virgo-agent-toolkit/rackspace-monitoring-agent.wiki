@@ -35,5 +35,6 @@ Averages giving the number of requests per second, the number of bytes served pe
 |waiting| The number of workers waiting for connection | Int64|
 
 Todo
-* Any detailed description on the status?
+* Verify the description
+* Link from the KC article and fix a link on that page
 * (not found in metrics) requests - requests - double
