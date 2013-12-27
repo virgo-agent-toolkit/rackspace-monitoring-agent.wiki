@@ -4,7 +4,9 @@ https://github.com/racker/virgo/tree/master/check
 http://docs.rackspace.com/cm/api/v1.0/cm-devguide/content/appendix-check-types.html
 
 # To-be Formally Documented
+* [agent.apache](./agent.apache)
 ## agent.apache
+
 Agent basic application check that parses /server-status?auto to see how well the server is doing
 
 http://httpd.apache.org/docs/current/mod/mod_status.html
