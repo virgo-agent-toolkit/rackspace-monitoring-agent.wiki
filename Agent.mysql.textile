@@ -30,15 +30,11 @@ Metrics
 |innodb.rows_inserted|The number of rows inserted into InnoDB tables. See "Innodb_rows_inserted":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_inserted|Int64|
 |innodb.rows_read|The number of rows read from InnoDB tables. See "Innodb_rows_read":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_read|Int64|
 |innodb.rows_updated|The number of rows updated in InnoDB tables. See "Innodb_rows_updated":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_updated|Int64|
-
-
-  Queries = { type = 'gauge', alias = 'core.queries', unit = 'queries'},
-
-  Threads_connected = { type = 'uint64', alias = 'threads.connected', unit = 'threads'},
-  Threads_created = { type = 'uint64', alias = 'threads.created', unit = 'threads'},
-  Threads_running = { type = 'uint64', alias = 'threads.running', unit = 'threads'},
-
-  Uptime = { type = 'uint64', alias = 'core.uptime', unit = 'seconds'},
+|core.queries|The number of statements executed by the server. See "Queries":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Queries|Int64|
+|threads.connected|The number of currently open connections. See "Threads_connected":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_connected|Int64|
+|threads.created|The number of threads created to handle connections. See "Threads_created":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_created|Int64|
+|threads.running|The number of threads that are not sleeping. See "Threads_running":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_running|Int64|
+|core.uptime|The number of seconds that the server has been up. See "Uptime":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Uptime|Int64|
 
   Qcache_free_blocks = { type = 'uint64', alias = 'qcache.free_blocks', unit = 'blocks'},
   Qcache_free_memory = { type = 'uint64', alias = 'qcache.free_memory', unit = 'bytes'},
