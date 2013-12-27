@@ -2,6 +2,7 @@ Agent basic application check that parses /server-status?auto to see how well th
 
 * "Source code":https://github.com/racker/virgo/blob/master/check/apache.lua
 * "Apache documentation":http://httpd.apache.org/docs/current/mod/mod_status.html
+* "Rackspace Knowledge Center article on apache status":http://www.rackspace.com/knowledge_center/article/enabling-and-using-apaches-modstatus-on-debian-and-ubuntu
 
 Attributes:
 * url (optional): URL (defaults to http://127.0.0.1/server-status?auto)
