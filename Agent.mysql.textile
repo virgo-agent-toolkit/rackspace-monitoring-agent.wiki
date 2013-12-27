@@ -33,9 +33,6 @@ Metrics
 |innodb.rows_inserted|The number of rows inserted into InnoDB tables. See "Innodb_rows_inserted":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_inserted|Int64|
 |innodb.rows_read|The number of rows read from InnoDB tables. See "Innodb_rows_read":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_read|Int64|
 |innodb.rows_updated|The number of rows updated in InnoDB tables. See "Innodb_rows_updated":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_updated|Int64|
-|threads.connected|The number of currently open connections. See "Threads_connected":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_connected|Int64|
-|threads.created|The number of threads created to handle connections. See "Threads_created":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_created|Int64|
-|threads.running|The number of threads that are not sleeping. See "Threads_running":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_running|Int64|
 |qcache.free_blocks|The number of free memory blocks in the query cache. See "Qcache_free_blocks":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_free_blocks|Int64|
 |qcache.free_memory|The amount of free memory for the query cache. http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_free_memory|Int64|
 |qcache.hits|The number of query cache hits. See "Qcache_hits":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_hits|Int64|
@@ -44,3 +41,6 @@ Metrics
 |qcache.not_cached|The number of noncached queries (not cacheable, or not cached due to the query_cache_type setting). See "Qcache_not_cached":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_not_cached|Int64|
 |qcache.queries_in_cache|The number of queries registered in the query cache. See "Qcache_queries_in_cache":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_queries_in_cache|Int64|
 |qcache.total_blocks|The total number of blocks in the query cache. See "Qcache_total_blocks":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_total_blocks|Int64|
+|threads.connected|The number of currently open connections. See "Threads_connected":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_connected|Int64|
+|threads.created|The number of threads created to handle connections. See "Threads_created":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_created|Int64|
+|threads.running|The number of threads that are not sleeping. See "Threads_running":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_running|Int64|
