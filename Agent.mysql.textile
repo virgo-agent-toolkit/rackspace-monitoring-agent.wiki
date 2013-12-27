@@ -16,6 +16,7 @@ Attributes
 |timeout|Plugin execution timeout in milliseconds|Optional|
 
 Metrics
+
 |_.Metric|_.Description|_.Type|
 |core.aborted_clients|The number of connections that were aborted because the client died without closing the connection properly. See "MySQL Aborted_clients":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Aborted_clients|Int64|
 |core.queries|The number of statements executed by the server. See "Queries":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Queries|Int64|
