@@ -1,16 +1,17 @@
 Agent basic application check that parses /server-status?auto to see how well the server is doing
 
-http://httpd.apache.org/docs/current/mod/mod_status.html
+* Source code: https://github.com/racker/virgo/blob/master/check/apache.lua
+* Apache documentation: http://httpd.apache.org/docs/current/mod/mod_status.html
 
 Attributes:
 * url (optional): URL (defaults to http://127.0.0.1/server-status?auto)
 * timeout (optional): Plugin execution timeout in milliseconds
 
-Metrics
-| Metric | Description | Type |
-|--------|-------------|------|
-|busy_workers|Number of workers that are busy|Int64|
-|bytes_per_request|Number of bytes per request|Int64|
+Metrics:
+
+|_.Metric|_.Description|_.Type|
+|busy_workers | Number of workers that are busy | Int64 |
+| bytes_per_request | Number of bytes per request | Int64 |
 |bytes_per_second|Number of bytes per second|Int64|
 |closing| ?                  |Int64|
 |cpu_load|Recent percentage of CPU time|Double|
@@ -22,7 +23,7 @@ Metrics
 |logging| ? | Int64|
 |open| ? |Int64|
 |reading| ? |Int64|
-|requests_per_second|Number of requests per second|Int64| 
+|requests_per_second|Number of requests per second|Int64|
 |sending| ? | Int64|
 |starting| ? | Int64|
 |total_access| Total number of accesses| Int64|
