@@ -5,9 +5,9 @@ http://docs.rackspace.com/cm/api/v1.0/cm-devguide/content/appendix-check-types.h
 
 # To-be Formally Documented
 * [agent.apache](./agent.apache)
+* [agent.mysql])./agent.mysql)
 
 # To-be Tested
-* agent.mysql
 * agent.redis
 * agent.mssql_version
 * agent.mssql_database
