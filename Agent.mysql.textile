@@ -16,12 +16,13 @@ Attributes
 |timeout|Plugin execution timeout in milliseconds|Optional|
 
 Metrics
-
 |_.Metric|_.Description|_.Type|
 |core.aborted_clients|The number of connections that were aborted because the client died without closing the connection properly. See "MySQL Aborted_clients":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Aborted_clients|Int64|
+|core.queries|The number of statements executed by the server. See "Queries":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Queries|Int64|
+|core.uptime|The number of seconds that the server has been up. See "Uptime":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Uptime|Int64|
 |innodb.buffer_pool_pages_dirty|The number of pages currently dirty. See "MySQL Innodb_buffer_pool_pages_dirty":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_dirty|Int64|
-|innodb.buffer_pool_pages_free|The number of free pages. See "Innodb_buffer_pool_pages_free":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_free|Int64|
 |innodb.buffer_pool_pages_flushed|The number of buffer pool page-flush requests. See "Innodb_buffer_pool_pages_flushed":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_flushed|Int64|
+|innodb.buffer_pool_pages_free|The number of free pages. See "Innodb_buffer_pool_pages_free":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_free|Int64|
 |innodb.buffer_pool_pages_total|The total size of the buffer pool, in pages. See "Innodb_buffer_pool_pages_total":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_buffer_pool_pages_total|Int64|
 |innodb.row_lock_time|The total time spent in acquiring row locks, in milliseconds. See "Innodb_row_lock_time":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_row_lock_time|Int64|
 |innodb.row_lock_time_avg|The average time to acquire a row lock, in milliseconds. See "Innodb_row_lock_time_avg":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_row_lock_time_avg|Int64|
@@ -30,11 +31,9 @@ Metrics
 |innodb.rows_inserted|The number of rows inserted into InnoDB tables. See "Innodb_rows_inserted":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_inserted|Int64|
 |innodb.rows_read|The number of rows read from InnoDB tables. See "Innodb_rows_read":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_read|Int64|
 |innodb.rows_updated|The number of rows updated in InnoDB tables. See "Innodb_rows_updated":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Innodb_rows_updated|Int64|
-|core.queries|The number of statements executed by the server. See "Queries":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Queries|Int64|
 |threads.connected|The number of currently open connections. See "Threads_connected":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_connected|Int64|
 |threads.created|The number of threads created to handle connections. See "Threads_created":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_created|Int64|
 |threads.running|The number of threads that are not sleeping. See "Threads_running":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_running|Int64|
-|core.uptime|The number of seconds that the server has been up. See "Uptime":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Uptime|Int64|
 |qcache.free_blocks|The number of free memory blocks in the query cache. See "Qcache_free_blocks":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_free_blocks|Int64|
 |qcache.free_memory|The amount of free memory for the query cache. http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_free_memory|Int64|
 |qcache.hits|The number of query cache hits. See "Qcache_hits":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_hits|Int64|
