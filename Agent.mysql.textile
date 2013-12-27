@@ -35,12 +35,11 @@ Metrics
 |threads.created|The number of threads created to handle connections. See "Threads_created":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_created|Int64|
 |threads.running|The number of threads that are not sleeping. See "Threads_running":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Threads_running|Int64|
 |core.uptime|The number of seconds that the server has been up. See "Uptime":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Uptime|Int64|
-
-  Qcache_free_blocks = { type = 'uint64', alias = 'qcache.free_blocks', unit = 'blocks'},
-  Qcache_free_memory = { type = 'uint64', alias = 'qcache.free_memory', unit = 'bytes'},
-  Qcache_hits = { type = 'gauge', alias = 'qcache.hits', unit = 'hits'},
-  Qcache_inserts = { type = 'gauge', alias = 'qcache.inserts', unit = 'inserts'},
-  Qcache_lowmem_prunes = { type = 'gauge', alias = 'qcache.lowmem_prunes', unit = 'prunes'},
-  Qcache_not_cached = { type = 'gauge', alias = 'qcache.not_cached', unit = 'queries'},
-  Qcache_queries_in_cache = { type = 'uint64', alias = 'qcache.queries_in_cache', unit = 'queries'},
-  Qcache_total_blocks = { type = 'uint64', alias = 'qcache.total_blocks', unit = 'blocks'},
+|qcache.free_blocks|The number of free memory blocks in the query cache. See "Qcache_free_blocks":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_free_blocks|Int64|
+|qcache.free_memory|The amount of free memory for the query cache. http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_free_memory|Int64|
+|qcache.hits|The number of query cache hits. See "Qcache_hits":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_hits|Int64|
+|qcache.inserts|The number of queries added to the query cache. See "Qcache_inserts":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_inserts|Int64|
+|qcache.lowmem_prunes|The number of queries that were deleted from the query cache because of low memory. See "Qcache_lowmem_prunes":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_lowmem_prunes|Int64|
+|qcache.not_cached|The number of noncached queries (not cacheable, or not cached due to the query_cache_type setting). See "Qcache_not_cached":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_not_cached|Int64|
+|qcache.queries_in_cache|The number of queries registered in the query cache. See "Qcache_queries_in_cache":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_queries_in_cache|Int64|
+|qcache.total_blocks|The total number of blocks in the query cache. See "Qcache_total_blocks":http://dev.mysql.com/doc/refman/5.5/en/server-status-variables.html#statvar_Qcache_total_blocks|Int64|
