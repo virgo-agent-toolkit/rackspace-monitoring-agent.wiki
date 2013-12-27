@@ -1,0 +1,15 @@
+Agent basic application for MySQL
+
+References:
+* https://github.com/racker/virgo/blob/master/check/mysql.lua
+
+Attributes
+
+|_.Field|_.Description|_.Validation|
+|host|Mysql server hostname (default: 127.0.0.1)"|Optional (default to 127.0.0.1)|
+|port|Mysql server port|Numeric, Optional (default: 3306)"|
+|socket|Path to domain socket|Optional|
+|mycnf|Load my.cnf|Optional|
+|username|Server username|Optional|
+|password|Server password|Optional|
+|timeout|Plugin execution timeout in milliseconds|Optional|
