@@ -1,6 +1,6 @@
 References
 * "Source":https://github.com/racker/virgo/blob/master/check/redis.lua
-* 
+* "Redis Info Command":http://redis.io/commands/INFO 
 
 Attributes
 
@@ -12,30 +12,46 @@ Attributes
 
 Metrics
 
-  bgrewriteaof_in_progress = { type = 'uint32' },
-  bgsave_in_progress = { type = 'uint32' },
-  blocked_clients = { type = 'uint32' },
-  changes_since_last_save = { type = 'uint32' },
-  connected_clients = { type = 'uint32' },
-  evicted_keys = { type = 'uint32' },
-????  expired_key = { type = 'uint32' },
-  pubsub_patterns = { type = 'uint32' }
-  total_commands_processed = { type = 'gauge' },
-  total_connections_received = { type = 'gauge' },
-  uptime_in_seconds = { type = 'uint32' },
-  used_memory = { type = 'uint64' },
-  redis_version = { type = 'string', alias = 'version' },
+|_.Metric|_.Description|_.Type|
+|bgrewriteaof_in_progress|(Redis 2.4.16 only) Flag indicating a AOF rewrite operation is on-going|Int32|
+|bgsave_in_progress|(Redis 2.4.16 only) Flag indicating a RDB save is on-going|Int32|
+|blocked_clients|Number of clients pending on a blocking call (BLPOP, BRPOP, BRPOPLPUSH)|Int32|
+|changes_since_last_save|(Redis 2.4.16 only) Number of changes since the last dump|Int32|
+|connected_clients|Number of client connections (excluding connections from slaves)|Int32|
+|evicted_keys|Number of evicted keys due to maxmemory limit|Int32|
+|pubsub_patterns|Global number of pub/sub pattern with client subscriptions|Int32|
+|total_commands_processed|Total number of commands processed by the server|Gauge|
+|total_connections_received|Total number of connections accepted by the server|Gauge|
+|uptime_in_seconds|Number of seconds since Redis server start|Int32|
+|used_memory|Total number of bytes allocated by Redis using its allocator (either standard libc, jemalloc, or an alternative allocator such as "tcmalloc":http://code.google.com/p/google-perftools/|Int64|
+|version|Version of the Redis server|String|
 
-Metric	Current Value (12:31am UTC)
-bgrewriteaof_in_progress	0
-bgsave_in_progress	0
-blocked_clients	0
-changes_since_last_save	1
-connected_clients	1
-evicted_keys	0
-pubsub_patterns	0
-total_commands_processed	5
-total_connections_received	5
-uptime_in_seconds	862
-used_memory	726352
-version	2.4.16
+
+Metric from 2.4.16
+* bgrewriteaof_in_progress	0
+* bgsave_in_progress	0
+* blocked_clients	0
+* changes_since_last_save	1
+* connected_clients	1
+* evicted_keys	0
+* pubsub_patterns	0
+* total_commands_processed	5
+* total_connections_received	5
+* uptime_in_seconds	862
+* used_memory	726352
+* version	2.4.16
+
+Metrics from 2.6.13
+* blocked_clients	0
+* connected_clients	1
+* evicted_keys	0
+* pubsub_patterns	0
+* total_commands_processed	3
+* total_connections_received	4
+* uptime_in_seconds	445
+* used_memory	541584
+* version	2.6.13
+
+Todo
+* Change expired_key to expired_keys
+* Add support to 2.6.13
