@@ -1,0 +1,22 @@
+Attributes
+|_.Name|_.Description|_.Validation|
+|host|Redis server hostname"|Required|
+|port|Redis server port|Required, number|
+|password|Optional redis server password|Optional|
+|timeout|Connection timeout in milliseconds|Optional|
+
+Metrics
+
+Metric	Current Value (12:31am UTC)
+evicted_keys	0
+version	2.4.16
+total_connections_received	5
+connected_clients	1
+pubsub_patterns	0
+changes_since_last_save	1
+used_memory	726352
+bgrewriteaof_in_progress	0
+blocked_clients	0
+total_commands_processed	5
+uptime_in_seconds	862
+bgsave_in_progress	0
