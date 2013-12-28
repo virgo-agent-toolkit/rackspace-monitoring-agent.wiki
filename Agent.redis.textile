@@ -1,4 +1,5 @@
 Attributes
+
 |_.Name|_.Description|_.Validation|
 |host|Redis server hostname"|Required|
 |port|Redis server port|Required, number|
