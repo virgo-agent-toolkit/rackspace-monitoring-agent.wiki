@@ -1,23 +1,41 @@
+References
+* "Source":https://github.com/racker/virgo/blob/master/check/redis.lua
+* 
+
 Attributes
 
 |_.Name|_.Description|_.Validation|
-|host|Redis server hostname"|Required|
+|host|Redis server hostname|Required|
 |port|Redis server port|Required, number|
 |password|Optional redis server password|Optional|
-|timeout|Connection timeout in milliseconds|Optional|
+|timeout|Connection timeout in milliseconds|Optional, default 5000|
 
 Metrics
 
+  bgrewriteaof_in_progress = { type = 'uint32' },
+  bgsave_in_progress = { type = 'uint32' },
+  blocked_clients = { type = 'uint32' },
+  changes_since_last_save = { type = 'uint32' },
+  connected_clients = { type = 'uint32' },
+  evicted_keys = { type = 'uint32' },
+????  expired_key = { type = 'uint32' },
+  pubsub_patterns = { type = 'uint32' }
+  total_commands_processed = { type = 'gauge' },
+  total_connections_received = { type = 'gauge' },
+  uptime_in_seconds = { type = 'uint32' },
+  used_memory = { type = 'uint64' },
+  redis_version = { type = 'string', alias = 'version' },
+
 Metric	Current Value (12:31am UTC)
-evicted_keys	0
-version	2.4.16
-total_connections_received	5
-connected_clients	1
-pubsub_patterns	0
-changes_since_last_save	1
-used_memory	726352
 bgrewriteaof_in_progress	0
-blocked_clients	0
-total_commands_processed	5
-uptime_in_seconds	862
 bgsave_in_progress	0
+blocked_clients	0
+changes_since_last_save	1
+connected_clients	1
+evicted_keys	0
+pubsub_patterns	0
+total_commands_processed	5
+total_connections_received	5
+uptime_in_seconds	862
+used_memory	726352
+version	2.4.16
