@@ -2,7 +2,7 @@
 
 ### Does the agent include a scheduler?
 
-### Is your agant nagios compatible?
+### Is your agent nagios compatible?
 
 ### Does the agent look more like the Zabbbix agent or is it more NRPE-like?
 
