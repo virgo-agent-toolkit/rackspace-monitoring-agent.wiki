@@ -1,0 +1,11 @@
+## collectd
+https://collectd.org/wiki/index.php/Main_Page
+
+## diamond
+https://github.com/BrightcoveOS/Diamond/wiki
+
+## statsd
+https://github.com/etsy/statsd/tree/master/docs
+
+## zabbix
+https://www.zabbix.com/documentation/2.0/manual/concepts/agent
