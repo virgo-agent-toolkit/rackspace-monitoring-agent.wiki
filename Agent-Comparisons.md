@@ -12,3 +12,6 @@ https://www.zabbix.com/documentation/2.0/manual/concepts/agent
 
 ## sensu
 https://github.com/sensu/sensu/blob/master/lib/sensu/daemon.rb
+
+## heka
+https://github.com/mozilla-services/heka
