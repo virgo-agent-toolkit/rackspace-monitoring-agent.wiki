@@ -9,3 +9,6 @@ https://github.com/etsy/statsd/tree/master/docs
 
 ## zabbix
 https://www.zabbix.com/documentation/2.0/manual/concepts/agent
+
+## sensu
+https://github.com/sensu/sensu/blob/master/lib/sensu/daemon.rb
