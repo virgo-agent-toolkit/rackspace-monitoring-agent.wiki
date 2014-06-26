@@ -15,3 +15,6 @@ https://github.com/sensu/sensu/blob/master/lib/sensu/daemon.rb
 
 ## heka
 https://github.com/mozilla-services/heka
+
+## graphdat
+http://blog.graphdat.com/post/64040061208/creating-a-graphdat-plugin-step-by-step
