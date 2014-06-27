@@ -9,6 +9,7 @@ https://github.com/etsy/statsd/tree/master/docs
 
 ## zabbix
 https://www.zabbix.com/documentation/2.0/manual/concepts/agent
+http://www.zabbix.com/zabbix_agent.php
 
 ## sensu
 https://github.com/sensu/sensu/blob/master/lib/sensu/daemon.rb
@@ -18,3 +19,10 @@ https://github.com/mozilla-services/heka
 
 ## graphdat
 http://blog.graphdat.com/post/64040061208/creating-a-graphdat-plugin-step-by-step
+
+## shinken
+https://shinken.readthedocs.org/en/latest/13_monitoring/monitoring-a-linux-via-local-agent.html
+
+## monit
+http://mmonit.com/wiki/Monit/FAQ
+
