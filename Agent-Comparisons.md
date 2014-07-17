@@ -26,3 +26,5 @@ https://shinken.readthedocs.org/en/latest/13_monitoring/monitoring-a-linux-via-l
 ## monit
 http://mmonit.com/wiki/Monit/FAQ
 
+## new relic
+https://docs.newrelic.com/docs/site/installing-the-agent
