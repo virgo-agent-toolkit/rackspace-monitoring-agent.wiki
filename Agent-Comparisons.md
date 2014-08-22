@@ -31,3 +31,6 @@ https://docs.newrelic.com/docs/site/installing-the-agent
 
 ## smokeping
 http://oss.oetiker.ch/smokeping/doc/smokeping_master_slave.en.html
+
+## nimsoft
+http://knowledgelayer.softlayer.com/procedure/install-nimsoft-monitoring-robot
