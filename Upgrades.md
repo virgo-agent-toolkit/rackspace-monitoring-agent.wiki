@@ -1,8 +1,6 @@
 ## Linux
 
-The monitoring agent, on upgrade request, will first send a HTTP request to the https://[endpoint IP]:443/VERSION. If this request succeeds and the version returned is greater (semver) than the currently running version, then the agent attempts to download the binary and signature payload. These files are downloaded to the `/var/run/rackspace-monitoring-agent/downloads/unverified/` directory.
-
-The signature is checked with x509 validation. If the signature validates, then the binary is moved into `/var/lib/rackspace-monitoring-agent/exe/rackspace-monitoring-agent` (the 'B' location).
+The monitoring agent, on upgrade request, will first send a HTTP request to the https://[endpoint IP]:443/VERSION. If this request succeeds and the version returned is greater (semver) than the currently running version, then the agent attempts to download the binary and signature payload. These files are downloaded to the `/var/run/rackspace-monitoring-agent/downloads/unverified/` directory. The signature is checked with x509 validation. If the signature validates, then the binary is moved into `/var/lib/rackspace-monitoring-agent/exe/rackspace-monitoring-agent` (the 'B' location). Depending on the flags passed to the agent, the agent may shutdown gracefully (upstart or systemd based systems), or restart via the `/etc/init.d` script.
 
 On unix systems, the binary located in `/usr/bin/rackspace-monitoring-agent` (the 'A' location) is smart to see if the binary in the 'B' location is newer. If the binary in the 'B' location is newer, then the agent is exec'ed off to the new one. If a user upgrades their agent via the package manager (yum or apt-get), then this version check will be the same, and the 'A' binary (the default one) will continue to run. This allows for agents to be kept up to date via the local system, and allow for hotfixes pushed by us.
 
