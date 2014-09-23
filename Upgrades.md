@@ -24,4 +24,4 @@ Example:
 /opt/ele/dev-bin/ele-agent-upgrade --account-id=acOne
 `
 
-Note: --kamikaze must be used to perform the action.
+_Note: --kamikaze must be used to perform the action._
