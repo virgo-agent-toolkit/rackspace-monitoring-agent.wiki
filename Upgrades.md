@@ -11,3 +11,17 @@ On unix systems, the binary located in `/usr/bin/rackspace-monitoring-agent` (th
 The monitoring agent, on upgrade request, will first send a HTTP request to the https://[endpoint IP]:443/VERSION. If this request succeeds and the version returned is greater (semver) than the currently running version, then the agent attempts to download the new MSI installer. This file is downloaded to the user's application data directory; so when run as an installed service this is `C:\Windows\system32\config\systemprofile\AppData\Local\Rackspace Monitoring\runtime\downloads\unverified\`. The internal MSI signature is checked to ensure the hash is valid and the signed MSI is trusted. If the signature validates and the version of the MSI is greater than the exisitng process version, the new MSI is installed.  Installing the new MSI will automatically stop the service, install the new files, and start the service.
 
 ## Server Side
+
+All upgrades are initiated server side with `/opt/ele/dev-bin/ele-agent-upgrade`. This tool allows for upgrades to be initiated in the following ways:
+
+* Datacenter
+* Account
+* Agent ID
+
+Example:
+
+`
+/opt/ele/dev-bin/ele-agent-upgrade --account-id=acOne
+`
+
+Note: --kamikaze must be used to perform the action.
