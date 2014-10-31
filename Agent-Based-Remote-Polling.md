@@ -3,9 +3,13 @@ Event though the agent checks are mostly used to poll metrics from the processes
 
 # Benefit
 
-* Provide remote monitoring for private networks (aka Private Network Monitoring) that can only be accessed from a server inside the network.
-* Allows teams that are already familiar with agent to deploy remote monitoring easily.
-* Provide the capability of 'agent-less' monitoring required for multi-tenant services that don't have host ownership.
+* Lower cost
+** Lower operation cost: Allows teams that are already familiar with agent to deploy remote monitoring easily.
+** Lower feature development cost: The basic feature of agent can be re-used: securely communicating with the server, proxy support, detect disconnect, auto-upgrade, etc.
+* Expanding the application of agent
+** Provide server availability monitoring (aka remote monitoring) for private networks (aka Private Network Monitoring) that can only be accessed from a server inside the network.
+** Provide capability to pull metrics of devices that don't have operating system to install agent on.
+** Provide the capability of 'agent-less' monitoring required for multi-tenant services that don't have host ownership.
 
 # Requirements
 
