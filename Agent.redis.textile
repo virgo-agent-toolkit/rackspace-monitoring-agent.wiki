@@ -5,8 +5,8 @@ References
 Attributes
 
 |_.Name|_.Description|_.Validation|
-|host|Redis server hostname|Required|
-|port|Redis server port|Required, number|
+|host|Redis server hostname|Optional, default 'localhost'|
+|port|Redis server port|Optional, default 6379|
 |password|Optional redis server password|Optional|
 |timeout|Connection timeout in milliseconds|Optional, default 5000|
 
