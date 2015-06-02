@@ -5,8 +5,10 @@ Agent basic application check that parses /server-status?auto to see how well th
 * "Rackspace Knowledge Center article on apache status":http://www.rackspace.com/knowledge_center/article/enabling-and-using-apaches-modstatus-on-debian-and-ubuntu
 
 Attributes:
-* url (optional): URL (defaults to http://127.0.0.1/server-status?auto)
-* timeout (optional): Plugin execution timeout in milliseconds
+
+|_.Field|_.Description|_.Validation|
+|url|Server host|String, Optional (default 'http://127.0.0.1/server-status?auto')|
+|timeout|Plugin execution timeout in milliseconds|Numeric, Optional (default: 3306)"|
 
 Metrics:
 
