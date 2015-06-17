@@ -4,13 +4,13 @@ Agent basic application check that parses /server-status?auto to see how well th
 * "Apache documentation":http://httpd.apache.org/docs/current/mod/mod_status.html
 * "Rackspace Knowledge Center article on apache status":http://www.rackspace.com/knowledge_center/article/enabling-and-using-apaches-modstatus-on-debian-and-ubuntu
 
-Attributes:
+## Attributes:
 
 |_.Field|_.Description|_.Validation|
 |url|Server host|String, Optional (default 'http://127.0.0.1/server-status?auto')|
 |timeout|Plugin execution timeout in milliseconds|Numeric, Optional (default: 3306)"|
 
-Metrics:
+## Metrics:
 
 Averages giving the number of requests per second, the number of bytes served per second and the average number of bytes per request
 
@@ -36,7 +36,8 @@ Averages giving the number of requests per second, the number of bytes served pe
 |uptime|Time since the last start/restart in milliseconds|Int64|
 |waiting| The number of workers waiting for connection | Int64|
 
-Todo
+## Todo
+
 * Verify the description
 * Link from the KC article and fix a link on that page
 * (not found in metrics) requests - requests - double
