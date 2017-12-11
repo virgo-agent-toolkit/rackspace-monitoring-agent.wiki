@@ -1,7 +1,13 @@
-Event though the agent checks are mostly used to poll metrics from the processes running on the same host, the design of agent allows it to be extended and poll metrics through the ports of other servers it can access. The remote polling is useful to provide server availability related checks.
+# Implementation
+
+Self-service deployment of remote-polling capability is implemented by the [Rackspace Monitoring Poller[(https://github.com/racker/rackspace-monitoring-poller). The specific motivation for that poller was for private network monitoring. As a result, the poller is configured is monitor within an allocated private zone.
+
+# Historical Notes
+
+Even though the agent checks are mostly used to poll metrics from the processes running on the same host, the design of agent allows it to be extended and poll metrics through the ports of other servers it can access. The remote polling is useful to provide server availability related checks.
 
 
-# Benefit
+## Benefit
 
 * Lower cost
  * Lower operation cost: Allows teams that are already familiar with agent to deploy remote monitoring easily.
@@ -11,7 +17,7 @@ Event though the agent checks are mostly used to poll metrics from the processes
  * Provide capability to pull metrics of devices that don't have operating system to install agent on.
  * Provide the capability of 'agent-less' monitoring required for multi-tenant services that don't have host ownership.
 
-# Requirements
+## Requirements
 
 We need to be able to deploy a version Virgo agent that allows us to execute the server availability checks (Ping, HTTP/HTTPS, SSH, TCP, etc.)
 
